@@ -1,0 +1,108 @@
+.timeline {
+    height: 56px;
+    background: rgba(12, 16, 28, 0.95);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid rgba(0, 212, 255, 0.1);
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 14px;
+}
+
+.playBtn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(0, 212, 255, 0.15);
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    color: #00d4ff;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s;
+    flex-shrink: 0;
+}
+
+.playBtn:hover {
+    background: rgba(0, 212, 255, 0.25);
+    box-shadow: 0 0 16px rgba(0, 212, 255, 0.2);
+}
+
+.time {
+    font-size: 12px;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    color: rgba(255, 255, 255, 0.5);
+    min-width: 42px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.slider {
+    flex: 1;
+    height: 32px;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.track {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 2px;
+}
+
+.fill {
+    position: absolute;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #00d4ff, #a855f7);
+    border-radius: 2px;
+    pointer-events: none;
+}
+
+.thumb {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 0 8px rgba(0, 212, 255, 0.5);
+    transform: translateX(-50%);
+    pointer-events: none;
+    transition: box-shadow 0.15s;
+}
+
+.speedControls {
+    display: flex;
+    gap: 4px;
+    flex-shrink: 0;
+}
+
+.speedBtn {
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.15s;
+    font-family: inherit;
+}
+
+.speedBtn:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.speedBtnActive {
+    background: rgba(0, 212, 255, 0.15);
+    border-color: rgba(0, 212, 255, 0.3);
+    color: #00d4ff;
+}
